@@ -2404,6 +2404,14 @@ PrefabInstance:
       value: ground
       objectReference: {fileID: 0}
     - target: {fileID: 7750404507732130955, guid: 86de07be84dac874baec9edc9b3f5346, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 7750404507732130955, guid: 86de07be84dac874baec9edc9b3f5346, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 10000
+      objectReference: {fileID: 0}
+    - target: {fileID: 7750404507732130955, guid: 86de07be84dac874baec9edc9b3f5346, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
